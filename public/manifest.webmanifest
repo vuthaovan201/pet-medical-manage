@@ -1,0 +1,17 @@
+{
+  "name": "Quản lý nhân sự · Phòng khám thú y",
+  "short_name": "Nhân sự",
+  "description": "Chấm công, lịch ca, công việc và nghỉ phép cho phòng khám thú y & pet shop.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1f4b",
+  "theme_color": "#0b1f4b",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

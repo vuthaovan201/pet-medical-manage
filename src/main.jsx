@@ -1,0 +1,12 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App.jsx';
+import './styles.css';
+import './lib/install.js';
+
+createRoot(document.getElementById('root')).render(<StrictMode><App /></StrictMode>);
+
+// Cho phép cài app lên màn hình điện thoại & dùng khi mạng chập chờn
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
